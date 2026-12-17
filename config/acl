@@ -1,0 +1,7 @@
+user vehicle_sim
+
+topic readwrite vehicles/+/telemetry
+topic readwrite vehicles/+/status
+topic readwrite vehicles/+/event
+topic readwrite vehicles/+/command
+topic readwrite vehicles/+/command/ack

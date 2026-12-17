@@ -1,0 +1,27 @@
+# Local MQTT credentials
+config/passwd
+
+# Environment and secret files
+.env
+.env.*
+*credential*
+*credentials*
+*secret*
+*password*
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+
+# Python caches
+__pycache__/
+**/__pycache__/
+simulator/__pycache__/
+*.pyc
+
+# Local Mosquitto generated test data
+config/test-data/
